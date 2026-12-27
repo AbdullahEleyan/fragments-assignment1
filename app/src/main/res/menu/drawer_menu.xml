@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/profileFragment"
+            android:icon="@drawable/user"
+            android:title="Profile" />
+        <item
+            android:id="@+id/messagesFragment"
+            android:icon="@android:drawable/ic_dialog_email"
+            android:title="Messages" />
+        <item
+            android:id="@+id/calendarFragment"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Calendar" />
+        <item
+            android:id="@+id/bookmarkFragment"
+            android:icon="@android:drawable/btn_star"
+            android:title="Bookmark" />
+        <item
+            android:id="@+id/contactUsFragment"
+            android:icon="@android:drawable/ic_menu_call"
+            android:title="Contact Us" />
+        <item
+            android:id="@+id/settingsFragment"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Settings" />
+    </group>
+    <item
+        android:id="@+id/nav_sign_out"
+        android:icon="@android:drawable/ic_lock_power_off"
+        android:title="Sign Out" />
+</menu>
